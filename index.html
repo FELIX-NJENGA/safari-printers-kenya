@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safari Printing</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="safari.jpeg" alt="Safari Printing Logo">
+      <h1>Safari Printing</h1>
+    </div>
+    <nav id="nav-menu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Safari Printing</h2>
+    <p>High-quality, reliable, and affordable printing solutions for your business and events.</p>
+    <a href="#order"><button>Place an Order</button></a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Safari Printing is a leading printing company in Kenya, offering professional services 
+      including business cards, flyers, banners, posters, and branded merchandise. 
+      We combine modern technology with creativity to deliver outstanding results.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Commercial Printing</h3><p>Company Brochure</p>
+      <p>flyers and posters</p>
+    <p>Business Cards, lettersheads,envelopes</p>
+  <p>corporate reports and catalogs</p></div>
+      <div class="card"><h3>Book and Magazine printing</h3><p>Educational books</p>
+      <p>church materials(hymn books, programs)</p>
+    <p>small magazines and newsletters</p></div>
+      <div class="card"><h3>Branding & marketing materials</h3><p>Products labels and packaging inserts</p>
+      <p>promotional materials for brands</p>
+    <p>Events programs and tickets</p></div>
+      <div class="card"><h3>Stationery Printing</h3><p>Receipt books(with numbering)</p>
+      <p>invoices ,delivery notes, quotation books</p>
+    <p>Certificates and official forms</p></div>
+    <div class="card"><h3>Religious & Social Events Printing</h3><p>Wedding cards, Funeral programs, invitation cards</p>
+  <p> Calendars, souvenirs and posters</p></div>
+ <div  class="card"><h3>Educational Materials</h3><p>Exercise books, Revision papers,Exams booklets</p>
+<p>Certificates and Student Handouts</p></div>
+<div class="card"><h3>Packaging & label Printing</h3><p>Food and drink packaging (small scale)</p>
+<p>Product Sleeves, cosmetic boxes, bottle labels</p></div>
+<div class="card"><h3>Printing For Goverment & NGOs</h3><p>Reports, Forms, Manuals, ID cards and certificates</p></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Our Work</h2>
+    <div class="grid">
+      <div class="card"><img src="https://picsum.photos/300/200?random=1" alt="Sample Work"></div>
+      <div class="card"><img src="https://picsum.photos/300/200?random=2" alt="Sample Work"></div>
+      <div class="card"><img src="https://picsum.photos/300/200?random=3" alt="Sample Work"></div>
+      <div class="card"><img src="https://picsum.photos/300/200?random=4" alt="Sample Work"></div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order">
+    <h2>Place an Order</h2>
+    <form action="https://formspree.io/f/mnqrvxyz" method="POST" enctype="multipart/form-data">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <select name="service" required>
+        <option value="">Select Service</option>
+        <option>Commercial Printing</option>
+        <option>Book and Magazine Printing</option>
+        <option>Branding & Marketing Materials</option>
+        <option>Stationary Printing</option>
+        <option>Religious & Social Events Printing</option>
+        <option>Educational Materials</option>
+        <option>Packaging & label Printing</option>
+        <option>Printing for Government & NGOs</option>
+      </select>
+      <input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png" required>
+      <textarea name="notes" rows="4" placeholder="Additional notes (e.g., size, quantity)"></textarea>
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +254 708583893</p>
+    <p><strong>Email:</strong> safariprinterske@gmail.com</p>
+    <p><strong>Address:</strong> Nairobi, Kenya</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Safari Printing. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
